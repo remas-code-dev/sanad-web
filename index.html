@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <link rel="stylesheet" href="style.css">
+   
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sanad | سند - رفيقك الذكي</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">♥</span>
+            <span>سند <small>Sanad</small></span>
+        </div>
+
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#features">مميزاتنا</a>
+            <a href="#about">عن سند</a>
+        </nav>
+
+        <a href="#login" class="nav-button">ابدأ الآن</a>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <span class="tag">♥ لأن الاهتمام مش له سن</span>
+
+                <h1>
+                    مش لازم تكون<br>
+                    جنبهم طول الوقت،
+                    <span>سند معاهم.</span>
+                </h1>
+
+                <p>
+                    رفيق ذكي لكبار السن، يساعدهم في تنظيم أدويتهم،
+                    ويقدم لهم الونس والدعم، ويقرب المسافات بينهم
+                    وبين عائلاتهم.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#login" class="primary-button">
+                        ابدأ رحلتك مع سند
+                    </a>
+
+                    <a href="#features" class="secondary-button">
+                        اكتشف المميزات
+                    </a>
+                </div>
+
+                <div class="trust">
+                    <span>♥</span>
+                    دعم • اهتمام • أمان
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="circle">
+                    <div class="heart">♥</div>
+                    <div class="visual-text">
+                        <h3>أنت مش لوحدك</h3>
+                        <p>سند دايمًا قريب منك</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="features" id="features">
+
+            <div class="section-heading">
+                <span>WHAT WE OFFER</span>
+                <h2>سند يهتم بكل التفاصيل</h2>
+                <p>ثلاث طرق بسيطة عشان نخلي يومهم أفضل.</p>
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+                    <div class="feature-icon">💊</div>
+                    <h3>تذكير الأدوية</h3>
+                    <p>تنبيهات صوتية تساعد كبار السن على تذكر مواعيد أدويتهم.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>الونس والتواصل</h3>
+                    <p>مساعد صوتي ورسائل عائلية تجعل التواصل أسهل وأقرب.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>طلب المساعدة</h3>
+                    <p>وسيلة واضحة لطلب المساعدة وإرسال تنبيه لجهات الاتصال المسجلة.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="login-section" id="login">
+
+            <div class="section-heading">
+                <span>WELCOME TO SANAD</span>
+                <h2>مين بيستخدم سند النهاردة؟</h2>
+                <p>اختار الواجهة المناسبة ليك.</p>
+            </div>
+
+            <div class="role-grid">
+
+                <div class="role-card">
+                    <div class="role-icon">👵</div>
+                    <h3>أنا كبير السن</h3>
+                    <p>عايز أستخدم سند وأتابع يومي.</p>
+                    <button onclick="selectRole('elder')">
+                        دخول كبار السن
+                    </button>
+                </div>
+
+                <div class="role-card">
+                    <div class="role-icon">👨‍👩‍👧</div>
+                    <h3>أنا من العائلة</h3>
+                    <p>عايز أطمن على أهلي وأتابعهم.</p>
+                    <button onclick="selectRole('family')">
+                        دخول العائلة
+                    </button>
+                </div>
+
+            </div>
+
+            <div id="role-message" class="role-message" aria-live="polite">
+                اختار نوع الحساب للبدء.
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="about">
+        <h2>♥ Sanad | سند</h2>
+        <p>مش مجرد تطبيق... ده دعم واهتمام.</p>
+        <small>© 2026 Sanad. All rights reserved.</small>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

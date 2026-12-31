@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanad - العائلة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">♥ سند | Sanad</div>
+    </header>
+
+    <main class="login-section">
+
+        <h1>أهلاً بيك في لوحة العائلة ❤️</h1>
+
+        <p>اطمئن على أحبائك وتابع تفاصيل الأدوية.</p>
+
+        <section class="feature-card">
+
+            <h2>💊 متابعة الأدوية</h2>
+
+            <p>حالة الأدوية ومواعيدها المسجلة.</p>
+
+            <div id="familyMedicineList">
+                جاري تحميل الأدوية...
+            </div>
+
+            <button
+                type="button"
+                class="primary-button"
+                onclick="loadFamilyMedicines()">
+                تحديث البيانات
+            </button>
+
+        </section>
+
+        <section class="feature-card">
+
+            <h2>🔔 آخر تحديث</h2>
+
+            <p id="familyLastUpdate">
+                لا توجد تحديثات حتى الآن.
+            </p>
+
+        </section>
+
+        <a href="index.html" class="primary-button">
+            العودة للرئيسية
+        </a>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

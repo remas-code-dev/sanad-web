@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanad - كبار السن</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">♥ سند | Sanad</div>
+    </header>
+
+    <main class="login-section">
+
+        <h1>أهلاً بيك في سند ❤️</h1>
+        <p>إحنا هنا عشان نساعدك ونكون جنبك كل يوم.</p>
+
+        <div class="feature-grid">
+
+            <!-- مواعيد الأدوية -->
+            <a href="medicine.html" class="feature-card">
+
+                <div class="feature-icon">💊</div>
+
+                <h3>مواعيد أدويتي</h3>
+
+                <p>تابع مواعيد أدويتك اليومية.</p>
+
+            </a>
+<a href="wens.html" class="feature-card">
+    <div class="feature-icon">💗</div>
+    <h3>ونس مع سند</h3>
+    <p>اتكلم مع سند بالصوت أو الكتابة، واحكي عن يومك وذكرياتك.</p>
+    <span class="primary-button">ابدأ المحادثة</span>
+</a>
+     <!-- طلب المساعدة العاجلة -->
+            <div class="feature-card">
+
+                <div class="feature-icon">🆘</div>
+
+                <h3>طلب المساعدة العاجلة</h3>
+
+                <p>لو محتاج مساعدة، سند هيساعدك تتواصل مع عائلتك.</p>
+
+                <label for="emergencyPhone">
+                    رقم هاتف فرد العائلة
+                </label>
+
+                <input
+                    type="tel"
+                    id="emergencyPhone"
+                    placeholder="مثال: 01012345678"
+                    style="width:100%; padding:12px; margin:10px 0; border-radius:10px; border:1px solid #ddd;"
+                >
+
+                <button
+                    type="button"
+                    class="primary-button"
+                    onclick="saveEmergencyContact()">
+                    حفظ رقم العائلة
+                </button>
+
+                <button
+                    type="button"
+                    class="primary-button"
+                    onclick="triggerSOS()"
+                    style="background:#C94C4C; margin-top:12px;">
+                    🆘 أحتاج إلى المساعدة الآن
+                </button>
+
+                <div id="sosActions" hidden style="margin-top:20px;">
+
+                    <p>اختار طريقة التواصل:</p>
+
+                    <a id="sosCall" class="primary-button" href="#">
+                        📞 اتصال بالعائلة
+                    </a>
+
+                    <a
+                        id="sosMessage"
+                        class="primary-button"
+                        href="#"
+                        style="margin-top:12px;">
+                        💬 إرسال رسالة استغاثة
+                    </a>
+
+                </div>
+
+                <p id="sosStatus" aria-live="polite"></p>
+
+            </div>
+
+        </div>
+
+        <a href="index.html" class="primary-button">
+            العودة للرئيسية
+        </a>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

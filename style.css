@@ -1,0 +1,682 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #FAF8F2;
+    color: #233D3A;
+    line-height: 1.8;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 8%;
+    background: #FFFFFF;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo-icon {
+    color: #D88E76;
+    font-size: 30px;
+}
+
+.logo small {
+    font-size: 13px;
+    color: #6A8580;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #46615C;
+    font-weight: 600;
+}
+
+.nav-button,
+.primary-button {
+    display: inline-block;
+    background: #347C70;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    border: none;
+    font-family: inherit;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Hero Section */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 90px 10%;
+    min-height: 520px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tag {
+    background: #E8F0E9;
+    color: #347C70;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.5;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #347C70;
+}
+
+.hero-content > p {
+    color: #71817B;
+    font-size: 17px;
+    max-width: 520px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.secondary-button {
+    border: 2px solid #347C70;
+    color: #347C70;
+    padding: 10px 24px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.trust {
+    margin-top: 25px;
+    color: #71817B;
+}
+
+.trust span {
+    color: #D88E76;
+}
+
+.hero-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.circle {
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    background: #E3EDE5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 15px 40px #233D3A15;
+}
+
+.heart {
+    font-size: 100px;
+    color: #D88E76;
+}
+
+.visual-text h3 {
+    font-size: 25px;
+}
+
+.visual-text p {
+    color: #71817B;
+}
+
+/* Sections */
+
+.features,
+.login-section {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+.section-heading span {
+    color: #D88E76;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #71817B;
+}
+
+/* Feature Cards */
+
+.feature-grid,
+.role-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.feature-card,
+.role-card {
+    display: block;
+    background: white;
+    padding: 30px 22px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #233D3A0B;
+    text-decoration: none;
+    color: #233D3A;
+}
+
+.feature-icon,
+.role-icon {
+    font-size: 45px;
+}
+
+.feature-card h3,
+.role-card h3 {
+    margin: 15px 0 8px;
+}
+
+.feature-card p,
+.role-card p {
+    color: #71817B;
+    font-size: 16px;
+}
+
+/* Role Selection */
+
+.role-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.role-card button {
+    background: #347C70;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.role-message {
+    margin-top: 25px;
+    color: #347C70;
+    font-weight: 700;
+}
+
+/* Footer */
+
+footer {
+    background: #233D3A;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer p {
+    color: #DCE7E1;
+}
+
+footer small {
+    display: block;
+    margin-top: 15px;
+    color: #B8C9C0;
+}
+
+/* Medicine Page */
+
+.medicine-page {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.medicine-page h1 {
+    color: #267A68;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.medicine-form,
+.medicine-list {
+    background: #F0F7F5;
+    padding: 30px;
+    margin: 25px auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    max-width: 600px;
+}
+
+.medicine-form label {
+    display: block;
+    text-align: right;
+    margin: 18px 0 8px;
+    font-size: 18px;
+}
+
+.medicine-form input {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 15px auto;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 17px;
+    font-family: inherit;
+}
+
+.medicine-form button {
+    background: #347F70;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Individual Medicine Item */
+
+.medicine-item {
+    background: white;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.medicine-item button {
+    background: #D88E76;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Reminder Banner */
+
+#reminderBanner {
+    background: #FFF3CD;
+    border: 2px solid #E6B94A;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 600px;
+    border-radius: 18px;
+    text-align: center;
+    color: #233D3A;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+#reminderBanner[hidden] {
+    display: none !important;
+}
+
+#reminderBanner:not([hidden]) {
+    display: block;
+}
+
+#reminderBanner h2 {
+    color: #805B00;
+}
+
+#reminderBanner p {
+    font-size: 19px;
+    color: #333;
+}
+
+#reminderBanner button {
+    background: #347F70;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+/* Medicine Status */
+
+#medicineStatus,
+#familyLastUpdate {
+    margin: 15px 0;
+    font-weight: 700;
+    color: #347C70;
+}
+
+/* Elder Page */
+
+.login-section > .feature-grid {
+    grid-template-columns: 1fr;
+    max-width: 700px;
+    margin: 35px auto;
+}
+
+.login-section > .feature-grid > .feature-card {
+    width: 100%;
+    text-align: center;
+}
+
+#emergencyPhone {
+    font-family: inherit;
+    font-size: 18px;
+}
+
+/* SOS */
+
+#sosActions a {
+    display: block;
+    margin-top: 12px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .hero-content > p {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .circle {
+        width: 260px;
+        height: 260px;
+    }
+
+    .feature-grid,
+    .role-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features,
+    .login-section {
+        padding: 55px 7%;
+    }
+
+    .medicine-page {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .medicine-form,
+    .medicine-list {
+        padding: 20px;
+    }
+
+    .medicine-item {
+        flex-direction: column;
+    }
+}
+/* =====================================
+   SANAD - WENS PAGE
+===================================== */
+
+.wens-body {
+    min-height: 100vh;
+}
+
+.wens-container {
+    width: min(850px, 92%);
+    margin: 35px auto;
+    padding-bottom: 40px;
+}
+
+.wens-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.wens-heart {
+    font-size: 55px;
+    color: #D88E76;
+}
+
+.wens-heading h1 {
+    font-size: 36px;
+    color: #347C70;
+}
+
+.wens-heading p {
+    color: #71817B;
+    font-size: 18px;
+}
+
+.wens-chat {
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px #233D3A12;
+}
+
+.chat-messages {
+    min-height: 280px;
+    max-height: 420px;
+    overflow-y: auto;
+    padding: 12px;
+    background: #FAF8F2;
+    border-radius: 15px;
+}
+
+.chat-message {
+    max-width: 85%;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 16px;
+    overflow-wrap: anywhere;
+}
+
+.chat-message strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.chat-message p {
+    font-size: 17px;
+}
+
+.sanad-message {
+    background: #E8F0E9;
+    margin-left: auto;
+}
+
+.user-message {
+    background: #FCEDE7;
+    margin-right: auto;
+}
+
+.wens-input-area {
+    margin-top: 25px;
+}
+
+.wens-input-area label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.wens-input-row {
+    display: flex;
+    gap: 10px;
+}
+
+.wens-input-row input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #DCE5DF;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.wens-input-row button {
+    background: #347C70;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 22px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.voice-area {
+    text-align: center;
+    margin-top: 30px;
+    padding: 25px 10px;
+    background: #F0F7F5;
+    border-radius: 18px;
+}
+
+.mic-button {
+    width: 85px;
+    height: 85px;
+    border: none;
+    border-radius: 50%;
+    background: #347C70;
+    color: white;
+    font-size: 36px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #347C7035;
+}
+
+.mic-button.listening {
+    background: #D88E76;
+    animation: micPulse 1.2s infinite;
+}
+
+.mic-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.voice-area h2 {
+    margin-top: 15px;
+    font-size: 23px;
+}
+
+.voice-area p {
+    color: #71817B;
+    margin-top: 8px;
+}
+
+.stop-voice-button {
+    margin-top: 18px;
+    padding: 10px 20px;
+    border: 1px solid #347C70;
+    background: white;
+    color: #347C70;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.wens-note {
+    text-align: center;
+    color: #71817B;
+    margin-top: 20px;
+}
+
+@keyframes micPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+@media (max-width: 600px) {
+    .wens-heading h1 {
+        font-size: 29px;
+    }
+
+    .wens-chat {
+        padding: 14px;
+    }
+
+    .wens-input-row {
+        flex-direction: column;
+    }
+
+    .wens-input-row button {
+        width: 100%;
+    }
+
+    .chat-message {
+        max-width: 95%;
+    }
+}

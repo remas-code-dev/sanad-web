@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مواعيد أدويتي | Sanad</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- الشريط العلوي -->
+    <header class="navbar">
+        <div class="logo">♥ سند | Sanad</div>
+    </header>
+
+    <main class="medicine-page">
+
+        <h1>💊 مواعيد أدويتي</h1>
+
+        <p>هنساعدك تفتكر مواعيد أدويتك كل يوم ❤️</p>
+
+        <!-- إضافة دواء جديد -->
+        <section class="medicine-form">
+
+            <h2>إضافة دواء جديد</h2>
+
+            <label for="medicineName">اسم الدواء</label>
+
+            <input
+                type="text"
+                id="medicineName"
+                placeholder="اكتب اسم الدواء هنا"
+            >
+
+            <label for="medicineTime">ميعاد الدواء</label>
+
+            <input
+                type="time"
+                id="medicineTime"
+            >
+
+            <button
+                type="button"
+                class="primary-button"
+                onclick="addMedicine()"
+            >
+                + إضافة الدواء
+            </button>
+
+        </section>
+
+        <!-- إعدادات التذكير الصوتي -->
+        <section class="medicine-form">
+
+            <h2>⚙️ إعدادات التذكير الصوتي</h2>
+
+            <h3>🔊 التسجيل الأول</h3>
+
+            <p>الصوت الأساسي عند حلول موعد الدواء</p>
+
+            <input
+                type="file"
+                id="reminderAudio"
+                accept="audio/*"
+            >
+
+            <button
+                type="button"
+                onclick="testReminderSound()"
+            >
+                تجربة الصوت الأول
+            </button>
+
+            <h3>🔔 التسجيل الثاني</h3>
+
+            <p>صوت مختلف إذا لم يتم تأكيد أخذ الدواء</p>
+
+            <input
+                type="file"
+                id="secondReminderAudio"
+                accept="audio/*"
+            >
+
+            <button
+                type="button"
+                onclick="testSecondReminderSound()"
+            >
+                تجربة الصوت الثاني
+            </button>
+
+            <p id="audioStatus">
+                لم يتم تحميل التسجيلات بعد.
+            </p>
+
+        </section>
+
+        <!-- صندوق التنبيه -->
+        <section id="reminderBanner" hidden>
+
+            <h2 id="reminderTitle">
+                🔔 حان موعد الدواء!
+            </h2>
+
+            <p id="reminderText"></p>
+
+            <button
+                type="button"
+                onclick="dismissReminder()"
+            >
+                تم، أخذت الدواء ❤️
+            </button>
+
+        </section>
+
+        <!-- قائمة الأدوية -->
+        <section class="medicine-list">
+
+            <h2>أدويتي اليومية</h2>
+
+            <div id="medicineList">
+                <p>لسه مفيش أدوية مضافة.</p>
+            </div>
+
+        </section>
+
+        <!-- حالة الأدوية -->
+        <section class="medicine-form">
+
+            <h2>📋 حالة الأدوية</h2>
+
+            <p id="medicineStatus">
+                لا توجد تحديثات حتى الآن.
+            </p>
+
+        </section>
+
+        <!-- العودة -->
+        <a
+            href="elder.html"
+            class="primary-button"
+        >
+            العودة للصفحة السابقة
+        </a>
+
+    </main>
+
+    <!-- ملف JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
